@@ -1,0 +1,3 @@
+Each individual match in protocard will be facilitated by a GameController Object. The GameController will manage all aspects of the current game, such as the number of players, each players' zones, whose turn it is, etc. The GameController will also have a Ruleset Object, which will determine each players' zones (hand, board, deck, grave, etc.), various attributes for those zones (such as max size, when cards should move between zones, etc.), the turn phases, the max number of players, the card set to be used in the current game, and more.
+
+...
